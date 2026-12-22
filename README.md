@@ -1,6 +1,6 @@
 # CoGeoGrasp
 
-*Contact-Geometry-Guided Pose Re-selection for Six-Degree-of-Freedom Grasp Detection with Limited Annotations*
+*Contact-Geometry-Guided Pose Re-selection for 6-DoF Grasp Detection*
 
 CoGeoGrasp re-selects grasp poses from the predictions of a frozen detector. It combines high-scoring rotation and depth classes into six candidate poses per proposal, estimates the friction robustness of each candidate from local contact geometry, and switches from the detector's pose only when the predicted gain exceeds a margin.
 
