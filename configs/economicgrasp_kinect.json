@@ -1,0 +1,9 @@
+{
+  "detector": "EconomicGrasp",
+  "camera": "kinect",
+  "num_rotations": 3,
+  "num_depths": 2,
+  "ensemble_size": 3,
+  "switch_margin": 0.05,
+  "fusion_weight": 0.7
+}
